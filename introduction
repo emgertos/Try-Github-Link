@@ -1,0 +1,8 @@
+# Store name and age in variables
+name = "Erika"
+age = 22
+
+# Print introduction
+print("=== INTRODUCTION ===")
+print("My name is", name + ".")
+print("I am", age, "years old.")
